@@ -17,14 +17,9 @@ app.get('/', (req, res) => {
 
 app.post('/submit', (req, res) => {
   const value = req.body.value;
-  res.redirect(`/${value}`);
-});
-
-app.get('/:variable', (req, res) => {
-  const variable = req.params.variable;
-  res.send(`La variable es: ${variable}`);
+  res.send(`La variable que escribiste es: ${value}`);
 });
 
 app.listen(port, () => {
-  console.log(`running server in ${port}`);
+  console.log(`Servidor corriendo en el puerto ${port}`);
 });
